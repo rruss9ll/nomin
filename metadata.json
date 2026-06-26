@@ -1,0 +1,6 @@
+{
+  "name": "Nomin Gamified RAG Platform",
+  "description": "Gamified RAG learning assistant and cooperative study system for HITSZ, incorporating interactive quizzes, study timers, and competitive cooperative lobbies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
